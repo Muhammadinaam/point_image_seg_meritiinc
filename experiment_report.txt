@@ -1,0 +1,37 @@
+Experiment: Pretrained vs. Non-Pretrained
+
+  - pretrained: True
+
+    * Training Completed. Time Taken: 105.36s, Validation Loss: 2.4948
+
+  - pretrained: False
+
+    * Training Completed. Time Taken: 108.93s, Validation Loss: 3.1937
+
+Experiment: Learning Rate Effect
+
+  - learning_rate: 0.01
+
+    * Training Completed. Time Taken: 174.11s, Validation Loss: 4793219072.0000
+
+  - learning_rate: 0.001
+
+    * Training Completed. Time Taken: 151.58s, Validation Loss: 1.7794
+
+  - learning_rate: 0.0001
+
+    * Training Completed. Time Taken: 140.82s, Validation Loss: 3.3542
+
+Experiment: Epoch Count
+
+  - epochs: 5
+
+    * Training Completed. Time Taken: 66.36s, Validation Loss: 2.9249
+
+  - epochs: 10
+
+    * Training Completed. Time Taken: 114.82s, Validation Loss: 4.7570
+
+  - epochs: 20
+
+    * Training Completed. Time Taken: 271.30s, Validation Loss: 2.4870
